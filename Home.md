@@ -55,3 +55,8 @@ Create a software that helps increase the number of recipes the user (Sarah) mak
   * System returns all possible recipe names based on the provided ingredients
   * Sarah selects a recipe from that list
   * System returns complete recipe
+
+### Constraints
+* Program will be built using .NET version 8
+* Program will be a console-based application
+* All data stored in a text file
