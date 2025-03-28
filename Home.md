@@ -39,25 +39,30 @@ Create a software that helps increase the number of recipes Sarah makes when she
   * [Sarah enters the recipe name](https://github.com/khuraibet/CS690-FinalProject/issues/1)
   * [Sarah enters the ingredients](https://github.com/khuraibet/CS690-FinalProject/issues/2)
   * [System store information persistently](https://github.com/khuraibet/CS690-FinalProject/issues/3)
-  * System checks input against list to see if recipe already exists
+  * [System checks input against list to see if recipe already exists](https://github.com/khuraibet/CS690-FinalProject/issues/6)
 ##### Non-functional Requirements
   * [Platform must be easy to navigate and enter info](https://github.com/khuraibet/CS690-FinalProject/issues/4)
   * [Platform must be ready to accept recipe on a whim](https://github.com/khuraibet/CS690-FinalProject/issues/5)
-  * Platform must clearly state when a recipe exists and prompt for overwrite
+  * [Platform must clearly state when a recipe exists and prompt for overwrite](https://github.com/khuraibet/CS690-FinalProject/issues/6)
 
 #### UC2: Return recipes by name
 ##### Functional Requirements
-  * Sarah enters name of recipe previously entered
-  * System returns ingredients list and instructions
+  * [Sarah enters name of recipe previously entered](https://github.com/khuraibet/CS690-FinalProject/issues/7)
+  * [System returns ingredients list and instructions](https://github.com/khuraibet/CS690-FinalProject/issues/8)
+##### Non-functional Requirements
+  * [Platform must be easy to navigate and enter info](https://github.com/khuraibet/CS690-FinalProject/issues/4)
+  * [Platform must be ready to accept recipe on a whim](https://github.com/khuraibet/CS690-FinalProject/issues/5)
 
 #### UC3: Return recipes by ingredients
 ##### Functional Requirements
-  * Sarah enters an ingredient
-  * System returns all possible recipe names that contain that ingredient
-  * Sarah enters another ingredient
-  * System returns all possible recipe names based on the provided ingredients
-  * Sarah selects a recipe from that list
-  * System returns complete recipe with highlighted missing ingredients
+  * [Sarah enters an ingredient](https://github.com/khuraibet/CS690-FinalProject/issues/9)
+  * [System returns all possible recipe names that contain that ingredient](https://github.com/khuraibet/CS690-FinalProject/issues/10)
+  * Sarah enters another ingredient (same as above)
+  * System returns all possible recipe names based on the provided ingredients (same as above)
+  * [Sarah selects a recipe from that list and system returns complete recipe with highlighted missing ingredients](https://github.com/khuraibet/CS690-FinalProject/issues/11)
+##### Non-functional Requirements
+  * [Platform must be easy to navigate and enter info](https://github.com/khuraibet/CS690-FinalProject/issues/4)
+  * [Platform must be ready to accept recipe on a whim](https://github.com/khuraibet/CS690-FinalProject/issues/5)
 
 ### Constraints
 * Program will be built using .NET version 8
