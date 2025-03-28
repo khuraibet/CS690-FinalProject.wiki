@@ -22,7 +22,7 @@ She ends up making spaghetti—again—and promises herself she’ll figure out 
 
 
 ### Business Requirement
-Create a software that helps increase the number of recipes the user (Sarah) makes when she is at home. 
+Create a software that helps increase the number of recipes Sarah makes when she is at home. 
 
 ### Use Cases
 #### UC1: Collect recipes
@@ -31,16 +31,19 @@ Create a software that helps increase the number of recipes the user (Sarah) mak
   * Flow:
     1. Sarah finds a recipes she likes
     2. Sarah logs the name of the recipe
-    3. Sarah enters the ingredients needed to complete this recipe
-    4. System stores the information
+    3. If recipe name already exists, alert and ask if she wants to replace it
+    4. Sarah enters the ingredients needed to complete this recipe
+    5. System stores the information
   * Frequency of use: random
 ##### Functional Requirements
   * [Sarah enters the recipe name](https://github.com/khuraibet/CS690-FinalProject/issues/1)
   * [Sarah enters the ingredients](https://github.com/khuraibet/CS690-FinalProject/issues/2)
   * [System store information persistently](https://github.com/khuraibet/CS690-FinalProject/issues/3)
+  * System checks input against list to see if recipe already exists
 ##### Non-functional Requirements
-  * (Platform must be easy to navigate and enter info)[https://github.com/khuraibet/CS690-FinalProject/issues/4]
-  * (Platform must be ready to accept recipe on a whim)[https://github.com/khuraibet/CS690-FinalProject/issues/5]
+  * [Platform must be easy to navigate and enter info](https://github.com/khuraibet/CS690-FinalProject/issues/4)
+  * [Platform must be ready to accept recipe on a whim](https://github.com/khuraibet/CS690-FinalProject/issues/5)
+  * Platform must clearly state when a recipe exists and prompt for overwrite
 
 #### UC2: Return recipes by name
 ##### Functional Requirements
@@ -54,7 +57,7 @@ Create a software that helps increase the number of recipes the user (Sarah) mak
   * Sarah enters another ingredient
   * System returns all possible recipe names based on the provided ingredients
   * Sarah selects a recipe from that list
-  * System returns complete recipe
+  * System returns complete recipe with highlighted missing ingredients
 
 ### Constraints
 * Program will be built using .NET version 8
