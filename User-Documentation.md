@@ -8,10 +8,6 @@ This document is to show how to run and use a running application.
   * Add a Recipe
   * Search for a Recipe
   * See All Recipes
-  * Enter the number of passengers boarded
-  * Application will ask you to continue entering data or exit
-    * `continue` will make you select the next stop and enter passenger count again
-    * `exit` will exit the program
 
 * Select "Add a Recipe" to add a new recipe
   * Enter the recipe name
