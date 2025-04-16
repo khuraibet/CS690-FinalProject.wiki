@@ -11,6 +11,7 @@ This document is to show how to run and use a running application.
 
 * Select "Add a Recipe" to add a new recipe
   * Enter the recipe name
+    * If the recipe name exists, it will prompt for a new input
   * Enter the source name (who provided you with the recipe)
   * Enter each ingredient one at a time
     * `Add another` will make you add another ingredient to the list
