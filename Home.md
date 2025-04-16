@@ -59,7 +59,7 @@ Create a software that helps increase the number of recipes Sarah makes when she
   * [System returns all possible recipe names that contain that ingredient](https://github.com/khuraibet/CS690-FinalProject/issues/10)
   * Sarah enters another ingredient (same as above)
   * System returns all possible recipe names based on the provided ingredients (same as above)
-  * [Sarah selects a recipe from that list and system returns complete recipe with highlighted missing ingredients](https://github.com/khuraibet/CS690-FinalProject/issues/11)
+
 ##### Non-functional Requirements
   * [Platform must be easy to navigate and enter info](https://github.com/khuraibet/CS690-FinalProject/issues/4)
   * [Platform must be ready to accept recipe on a whim](https://github.com/khuraibet/CS690-FinalProject/issues/5)
