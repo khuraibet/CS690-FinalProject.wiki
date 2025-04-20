@@ -32,6 +32,6 @@ The repository is protected so you cannot directly commit to the main branch. Pl
 ### Making a release
 * Inside the solution directory
   * `dotnet publish`
-  * Copy/paste `stops.txt` to the publish folder noted in the output of the command
+  * Copy/paste `recipes.txt` to the publish folder noted in the output of the command
   * `zip -r FinalProject.zip *` to create the zip file of executables
 * Create a new release in GitHub with the appropriate version number and notes
